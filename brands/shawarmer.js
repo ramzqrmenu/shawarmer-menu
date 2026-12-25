@@ -1,5 +1,6 @@
 // SHAWARMER (شاورمر) — QR menü konsepti (v2). Gerçek zincir, resmi bağlantı yok.
-// Ürün adı, açıklama ve fiyat kaynağı: Ninja teslimat menüsü (23.12.2026). Uydurma fiyat yok; adres ve puan bilinmediği için yazılmadı.
+// Ürün adı, açıklama ve fiyat kaynağı: Ninja teslimat menüsü (23.12.2026). Uydurma fiyat yok.
+// Telefon, adres, saat ve puan: Google Maps (26.12.2026), Riyad'da en çok yorumu olan şube.
 // Logo, renk ve font: brands/shawarmer/site/ (markanın kendi sitesinden doğrulandı). Ürün görselleri: Google Flow, referans markanın kendi ürün fotoğrafları.
 // Düzen: sq/ = 600 px, sq/t/ = 320 px, hepsi aynı zemin + daire. QR menü: qr.html?b=shawarmer (sadece Arapça)
 // Ürün: [ad, fiyat, null, görsel, açıklama, kalori]
@@ -12,7 +13,7 @@ window.BRAND = {
   currency: { ar: "ر.س", symbol: "sar", decimals: 2 },
   colors: {"bg": "#fff6ec", "fg": "#1d1d1b", "ink": "#1d1d1b", "muted": "#6b625a", "accent": "#72253d", "accent2": "#fff0df", "line": "rgba(29,29,27,.1)"},
   fonts: {},
-  contact: {"instagram": "shawarmersa", "phone": "920008080"},
+  contact: {"instagram": "shawarmersa", "phone": "+966 9200 08080", "address": {"ar": "طريق الملك عبدالعزيز الفرعي، المروج، الرياض 12271"}, "mapsUrl": "https://maps.google.com/?cid=3542144728691650803", "rating": {"score": "4.0", "count": 3637}, "hours": {"ar": [["السبت – الأربعاء", "10:00 ص – 3:00 ص"], ["الخميس", "10:00 ص – 4:00 ص"], ["الجمعة", "12:00 م – 4:00 ص"]]}},
   menu: {
     "c0": [
       ["اثنين عربي", 22, null, "arabi2.webp", {"ar": "2 شاورما دجاج مع صوص المتوّم بالخبز العربي مع البطاطس والمخلل"}],
@@ -52,13 +53,13 @@ window.BRAND = {
     ]
   },
   qr: {
-    theme: "clean", defaultView: "list", hideCount: true,
+    theme: "clean", feedback: {}, defaultView: "list", hideCount: true,
     imgDir: "sq/", thumbDir: "sq/t/",
     cover: "cover-qr.webp", coverRatio: "1/1",
     logo: "site/logo.svg",
     title: {"ar": "شاورمر"},
     subtitle: {"ar": "كلنا شاورما"},
-    note: {"ar": "الأسعار كما ظهرت في تطبيق نينجا للتوصيل، ديسمبر 2026، وقد تختلف في الفروع. · تصميم تجريبي غير رسمي · الصور مولّدة بالذكاء الاصطناعي"},
+    note: {"ar": "الأسعار كما ظهرت في تطبيق نينجا للتوصيل، ديسمبر 2026، وقد تختلف في الفروع. · العنوان والتقييم من خرائط Google لأحد فروع الرياض. · تصميم تجريبي غير رسمي · الصور مولّدة بالذكاء الاصطناعي"},
     cats: [
       {"ar": "شاورما", "from": ["c0"], "icon": "arabi2.webp"},
       {"ar": "شطحات", "from": ["c1"], "icon": "mukarmal.webp"},
